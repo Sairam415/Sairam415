@@ -22,7 +22,7 @@ I'm an **AWS Certified Solutions Architect – Associate** and **AWS DevOps Engi
 
 ## 💼 Professional Experience
 
-### 🏢 IntouchCX — AWS DevOps Engineer *(1 Year 2 Months)*
+### 🏢 IntouchCX — AWS DevOps Engineer *(1 Year 10 Months)*
 - Designed and maintained Jenkins/Bamboo CI/CD pipelines and managed Docker/Kubernetes (EKS) workloads.
 - Automated AWS infrastructure and configuration using Terraform and Ansible.
 - Collaborated with development teams, monitored systems via Prometheus/Grafana, and practiced DevSecOps principles.
