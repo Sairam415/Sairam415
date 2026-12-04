@@ -2,7 +2,7 @@
 ### 🚀 DevOps Engineer | AWS Certified Solutions Architect – Associate
 > **Kubernetes • Docker • Terraform • Jenkins • Linux**
 
-📍 **Bengaluru, India** | 💼 **4 Years Experience** | 🏅 **[AWS Certified Solutions Architect – Associate (SAA-C03)](https://credly.com)**
+📍 **Bengaluru, India** | 💼 **4 Years Experience** | 🏅 **[Verify AWS Certification (Credly)](https://credly.com)**
 
 ---
 
@@ -36,16 +36,19 @@ I'm an **AWS Certified Solutions Architect – Associate** and **AWS DevOps Engi
 
 ## 🎓 Education & Certification
 
-- **Certification:** AWS Certified Solutions Architect – Associate (SAA-C03) — [Verify on Credly](https://credly.com)
-- **Education:** B.Tech, Chintalapudi Engineering College *(2018–2022)*
+- **AWS Certified Solutions Architect – Associate (SAA-C03)**  
+  🔗 Credential Link: https://credly.com  
+  🆔 Credential ID: `2ff7536ff2e1471fb5b6d19fdc60f4be`
+- **B.Tech** — Chintalapudi Engineering College *(2018–2022)*
 
 ---
 
 ## 🤝 Let's Connect!
 
-- 📧 **Email:** [sairgorantla@gmail.com](mailto:sairgorantla@gmail.com)
-- 💼 **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
-- 🐙 **GitHub:** [://github.com](https://://github.com)
+- 💼 **LinkedIn:** https://linkedin.com
+- 🐙 **GitHub:** https://github.com
+- 📧 **Email:** sairgorantla@gmail.com
 
 ---
-<p align="center"><b>⚡ Automate Everything. Build Reliably. Deploy Confidently.</b></p>
+
+**⚡ Automate Everything. Build Reliably. Deploy Confidently.**
