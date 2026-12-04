@@ -47,8 +47,8 @@ I'm an **AWS Certified Solutions Architect – Associate** and **AWS DevOps Engi
 ## 🤝 Let's Connect!
 
 - 💼 **LinkedIn:** https://linkedin.com
-- 🐙 **GitHub:** https://github.com
 - 📧 **Email:** sairgorantla@gmail.com
+- 📱 **Mobile:** +91 9347885748
 
 ---
 
