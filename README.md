@@ -9,7 +9,7 @@
 <img src="https://img.shields.io/badge/Experience-4%20Years-0A66C2?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white" />
 <img src="https://img.shields.io/badge/DevOps-Automation-38BDF8?style=for-the-badge" />
-<a href="https://credly.com" target="_blank"><img src="https://shields.io" /></a>
+<a href="https://credly.com/badges/255a83a9-533a-42df-a4c6-58a57c86488b/public_url" target="_blank"><img src="https://shields.io/badge/AWS_Certified-Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" /></a>
 </p>
 
 👨‍💻 About Me
