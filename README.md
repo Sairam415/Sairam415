@@ -27,7 +27,7 @@ I'm an **AWS Certified Solutions Architect – Associate** and **AWS DevOps Engi
 - Automated AWS infrastructure and configuration using Terraform and Ansible.
 - Collaborated with development teams, monitored systems via Prometheus/Grafana, and practiced DevSecOps principles.
 
-### 🏢 Softtalk Technologies Limited — AWS DevOps Engineer *(2 Years 10 Months)*
+### 🏢 Softtalk Technologies Limited — AWS DevOps Engineer *(2 Years 3 Months)*
 - Configured and maintained core AWS resources (EC2, S3, VPC, IAM, ELB) and Linux environments.
 - Built automated Jenkins build pipelines, Dockerized applications, and managed Kubernetes resources.
 - Monitored production health using CloudWatch and automated routine tasks with Shell scripts.
