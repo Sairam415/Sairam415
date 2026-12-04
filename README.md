@@ -2,14 +2,16 @@
 ### 🚀 DevOps Engineer | AWS Certified Solutions Architect – Associate | Kubernetes • Docker • Terraform • Jenkins • Linux
 
 <p align="center">
-<img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://demolab.com" alt="Typing SVG" />
 </p>
 
 <p align="center">
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<a href="https://www.credly.com/badges/255a83a9-533a-42df-a4c6-58a57c86488b/public_url" target="_blank"><img src="https://shields.io" /></a>
+  <img src="https://shields.io" alt="AWS DevOps Engineer" />
+  <img src="https://shields.io" alt="4 Years Experience" />
+  <img src="https://shields.io" alt="Location" />
+  <a href="https://credly.com" target="_blank">
+    <img src="https://shields.io" alt="AWS Certified SAA-C03" />
+  </a>
 </p>
 
 ---
@@ -43,16 +45,32 @@ I'm an **AWS Certified Solutions Architect – Associate** and **AWS DevOps Engi
 ## 🎯 Tech Stack & Certifications
 
 - **Core Stack:** AWS, Jenkins, Bamboo, Docker, Kubernetes, Terraform, Ansible, Git, Prometheus, Grafana, Python, Linux.
-- **Certification:** **AWS Certified Solutions Architect – Associate (SAA-C03)** — [Verify Credly Badge](https://www.credly.com/badges/255a83a9-533a-42df-a4c6-58a57c86488b/public_url).
+- **Certification:** **AWS Certified Solutions Architect – Associate (SAA-C03)** — [Verify Credly Badge](https://credly.com).
 - **Education:** B.Tech, Chintalapudi Engineering College (2018–2022).
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://vercel.app" alt="Sairam415's GitHub stats" height="165" />
+  <img src="https://demolab.com" alt="GitHub Streak" height="165" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect!
 
 <p align="center">
-<a href="mailto:sairgorantla@gmail.com"><img src="https://shields.io" /></a>
-<a href="https://linkedin.com" target="_blank"><img src="https://shields.io" /></a>
-<a href="https://github.com" target="_blank"><img src="https://shields.io" /></a>
+  <a href="mailto:sairgorantla@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com" target="_blank">
+    <img src="https://shields.io" alt="GitHub" />
+  </a>
 </p>
+
 <p align="center">📍 Bengaluru, India | <b>⚡ Automate Everything. Build Reliably. Deploy Confidently.</b></p>
