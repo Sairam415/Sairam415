@@ -1,5 +1,5 @@
 👋 Hey, I'm Gorantla Sai Ram!
-🚀 AWS DevOps Engineer | Cloud Infrastructure | CI/CD | Kubernetes
+🚀 DevOps Engineer | AWS Certified Solutions Architect – Associate | Kubernetes • Docker • Terraform • Jenkins • Linux
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AWS+DevOps+Engineer;Cloud+Infrastructure+%7C+Automation;Docker+%7C+Kubernetes+%7C+Terraform;Building+Reliable+Cloud+Solutions" alt="Typing SVG" />
@@ -105,6 +105,13 @@ Monitoring	Prometheus, Grafana, CloudWatch
 Scripting	Shell, Python
 OS	Linux, Ubuntu
 Collaboration	Jira, Confluence
+## 🏆 Certifications
+
+- **AWS Certified Solutions Architect – Associate (SAA-C03)**  
+  Issued by **Amazon Web Services (AWS)**  
+  🔗 [Verify Credential on Credly](https://credly.com) | Validation ID: `2ff7536ff2e1471fb5b6d19fdc60f4be`
+
+
 🎓 Education
 
 🎓 Bachelor of Technology (B.Tech)
