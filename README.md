@@ -2,7 +2,7 @@
 ### 🚀 DevOps Engineer | AWS Certified Solutions Architect – Associate
 > **Kubernetes • Docker • Terraform • Jenkins • Linux**
 
-📍 **Bengaluru, India** | 💼 **4 Years Experience** | 🏅 **[Verify AWS Certification (Credly)](https://credly.com)**
+📍 **Bengaluru, India** | 💼 **4 Years Experience** | 🏅 **[Verify AWS Certification (Credly)](https://www.credly.com/badges/255a83a9-533a-42df-a4c6-58a57c86488b/public_url)**
 
 ---
 
@@ -37,7 +37,7 @@ I'm an **AWS Certified Solutions Architect – Associate** and **AWS DevOps Engi
 ## 🎓 Education & Certification
 
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**  
-  🔗 Credential Link: https://credly.com  
+  🔗 Credential Link: https://www.credly.com/badges/255a83a9-533a-42df-a4c6-58a57c86488b/public_url  
   🆔 Credential ID: `2ff7536ff2e1471fb5b6d19fdc60f4be`
 - **B.Tech** — Chintalapudi Engineering College *(2018–2022)*
 
