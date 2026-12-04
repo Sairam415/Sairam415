@@ -109,7 +109,7 @@ Collaboration	Jira, Confluence
 
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**  
   Issued by **Amazon Web Services (AWS)**  
-  🔗 [Verify Credential on Credly](https://credly.com) | Validation ID: `2ff7536ff2e1471fb5b6d19fdc60f4be`
+  🔗 [Verify Credential on Credly]([https://credly.com](https://www.credly.com/badges/255a83a9-533a-42df-a4c6-58a57c86488b/public_url) | Validation ID: `2ff7536ff2e1471fb5b6d19fdc60f4be`
 
 
 🎓 Education
