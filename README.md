@@ -9,6 +9,7 @@
 <img src="https://img.shields.io/badge/Experience-4%20Years-0A66C2?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws&logoColor=white" />
 <img src="https://img.shields.io/badge/DevOps-Automation-38BDF8?style=for-the-badge" />
+<a href="https://credly.com" target="_blank"><img src="https://shields.io" /></a>
 </p>
 
 👨‍💻 About Me
